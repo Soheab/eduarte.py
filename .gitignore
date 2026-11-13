@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+tests/
+captures/
+.ruff_cache/
+dist/
+session*.json
+signin-debug.html
+.pytest_cache/
